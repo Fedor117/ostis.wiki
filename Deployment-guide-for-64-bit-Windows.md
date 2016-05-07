@@ -1,5 +1,3 @@
-## Welcome to the ostis wiki!
-
 ## To run OSTIS on Windows (64-bit only) you need to install the following programs:
 1. **Visual Studio 2013.5 Community** - https://go.microsoft.com/fwlink/?LinkId=532496&type=ISO&clcid=0x409
 2. **Qt 5.5 x64 for msvc2013** - http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013_64-5.5.1.exe
